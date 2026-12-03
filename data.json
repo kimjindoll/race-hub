@@ -1,7 +1,7 @@
 {
- "lastUpdated": "2026-12-03 01:36",
+ "lastUpdated": "2026-12-04 05:53",
  "sourceLog": {
-  "roadrun": "성공 (28건)",
+  "roadrun": "성공 (27건)",
   "triathlon.or.kr": "성공 (29건)"
  },
  "events": [
@@ -155,19 +155,6 @@
    "status": "접수마감",
    "reg": "2026.8.14 ~ 2026.11.30",
    "url": "http://roadracing.co.kr/",
-   "note": null,
-   "src": "roadrun",
-   "justOpened": false
-  },
-  {
-   "name": "2026 대전보문산트레일",
-   "cat": "trail",
-   "date": "2026-12-06",
-   "loc": "오월드 주차장 명품/파브코리아",
-   "courses": "15km, 10km",
-   "status": "접수중",
-   "reg": "2026.8.28 ~ 2026.12.5",
-   "url": "http://www.mtrailrun.kr/",
    "note": null,
    "src": "roadrun",
    "justOpened": false
