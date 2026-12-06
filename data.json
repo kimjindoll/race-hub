@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-05 11:46",
+ "lastUpdated": "2026-12-06 11:06",
  "sourceLog": {
   "roadrun": "성공 (27건)",
   "triathlon.or.kr": "성공 (29건)"
@@ -27,84 +27,6 @@
    "reg": null,
    "url": "https://www.jindo.go.kr",
    "note": "11월 중 예정, 공식 공지 대기",
-   "justOpened": false
-  },
-  {
-   "name": "2026 모악트레일런",
-   "cat": "trail",
-   "date": "2026-12-05",
-   "loc": "대한민국술테마박물관 완주군/완주군체육회",
-   "courses": "23K, 10K",
-   "status": "접수마감",
-   "reg": "2026.10.26 ~ 2026.11.20",
-   "url": "http://samsam3315.imweb.me/75",
-   "note": null,
-   "src": "roadrun",
-   "justOpened": false
-  },
-  {
-   "name": "2026 허그런(HUG RUN)",
-   "cat": "road",
-   "date": "2026-12-05",
-   "loc": "상암 월드컵공원 평화광장 동방사회복지회",
-   "courses": "10km, 5km",
-   "status": "접수마감",
-   "reg": "2026.10.6 ~ 2026.11.8",
-   "url": "http://hugrun.kr",
-   "note": null,
-   "src": "roadrun",
-   "justOpened": false
-  },
-  {
-   "name": "제4회 가든파이브 라이프 레이스",
-   "cat": "road",
-   "date": "2026-12-05",
-   "loc": "마니아 서울 가든파이브라이프 중앙광장 스포테인",
-   "courses": "하프, 10km, 5km",
-   "status": "접수마감",
-   "reg": "2026.9.10 ~ 2026.11.16",
-   "url": "http://www.irunman.kr",
-   "note": null,
-   "src": "roadrun",
-   "justOpened": false
-  },
-  {
-   "name": "전국마라톤협회 2026 골드런 레이스",
-   "cat": "road",
-   "date": "2026-12-05",
-   "loc": "금산세계인삼엑스포광장 전국마라톤협회",
-   "courses": "하프, 10km, 5km",
-   "status": "접수마감",
-   "reg": "2026.8.31 ~ 2026.11.25",
-   "url": "http://mara1080.com/event/df4b4e7d-4fbc-4843-858c-f15c032e92cb",
-   "note": null,
-   "src": "roadrun",
-   "justOpened": false
-  },
-  {
-   "name": "2026 유관순 평화 마라톤",
-   "cat": "road",
-   "date": "2026-12-05",
-   "loc": "천안 독립기념관 겨레의 큰 마 천안시체육회, 대전일보사",
-   "courses": "10km, 5km",
-   "status": "접수마감",
-   "reg": "2026.11.17 ~ 2026.11.23",
-   "url": "http://ryugwansun.co.kr/",
-   "note": null,
-   "src": "roadrun",
-   "justOpened": false
-  },
-  {
-   "name": "제23회 한강시민마라톤",
-   "cat": "road",
-   "date": "2026-12-05",
-   "loc": "여의도 물빛무대 앞 광장 (사)대한생활체육회",
-   "courses": "하프, 10km, 5km",
-   "status": "접수마감",
-   "reg": "2026.8.1 ~ 2026.11.16",
-   "url": "http://www.hangangmarathon.kr/",
-   "note": null,
-   "src": "roadrun",
    "justOpened": false
   },
   {
