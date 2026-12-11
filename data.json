@@ -1,7 +1,7 @@
 {
- "lastUpdated": "2026-12-10 18:13",
+ "lastUpdated": "2026-12-11 19:47",
  "sourceLog": {
-  "roadrun": "성공 (27건)",
+  "roadrun": "성공 (26건)",
   "triathlon.or.kr": "성공 (29건)"
  },
  "events": [
@@ -155,19 +155,6 @@
    "status": "접수마감",
    "reg": "2026.9.14 ~ 2026.9.14",
    "url": "http://www.jinma.co.kr",
-   "note": null,
-   "src": "roadrun",
-   "justOpened": false
-  },
-  {
-   "name": "부산금정산성트레일",
-   "cat": "trail",
-   "date": "2026-12-13",
-   "loc": "금정산성공원 파브코리아/명품",
-   "courses": "18km, 10km",
-   "status": "접수중",
-   "reg": "2026.8.15 ~ 2026.12.12",
-   "url": "http://www.mtrailrun.kr/",
    "note": null,
    "src": "roadrun",
    "justOpened": false
