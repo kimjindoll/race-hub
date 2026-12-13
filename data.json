@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-12 19:53",
+ "lastUpdated": "2026-12-13 17:59",
  "sourceLog": {
   "roadrun": "성공 (26건)",
   "triathlon.or.kr": "성공 (29건)"
@@ -27,84 +27,6 @@
    "reg": null,
    "url": "https://www.jindo.go.kr",
    "note": "11월 중 예정, 공식 공지 대기",
-   "justOpened": false
-  },
-  {
-   "name": "2026 평창 스노우런",
-   "cat": "road",
-   "date": "2026-12-12",
-   "loc": "알펜시아 스키점프센터 평창관광문화재단",
-   "courses": "15km, 7.5km",
-   "status": "접수마감",
-   "reg": "2026.10.24 ~ 2026.12.4",
-   "url": "http://order.doortoout.com/12/8/78",
-   "note": null,
-   "src": "roadrun",
-   "justOpened": false
-  },
-  {
-   "name": "2026 연합뉴스 하남 국제 트레일런 페스티벌",
-   "cat": "trail",
-   "date": "2026-12-12",
-   "loc": "미사경정공원 및 하남시 일대 연합뉴스,하남시,한국체육대학교",
-   "courses": "10km, 5km, 15km, 28km",
-   "status": "접수마감",
-   "reg": "2026.10.8 ~ 2026.11.26",
-   "url": "http://yhitf.co.kr",
-   "note": null,
-   "src": "roadrun",
-   "justOpened": false
-  },
-  {
-   "name": "2026 소년소녀 가장 돕기 기부런",
-   "cat": "road",
-   "date": "2026-12-12",
-   "loc": "걷기 상암동 평화광장 소풍",
-   "courses": "10km, 5km",
-   "status": "접수마감",
-   "reg": "2026.8.18 ~ 2026.11.6",
-   "url": "http://gibukidsrun.kr",
-   "note": null,
-   "src": "roadrun",
-   "justOpened": false
-  },
-  {
-   "name": "화성레이스",
-   "cat": "road",
-   "date": "2026-12-12",
-   "loc": "봉담2생태체육공원 화성시러닝크루연맹",
-   "courses": "10km, 5km",
-   "status": "접수마감",
-   "reg": "2026.11.4 ~ 2026.11.14",
-   "url": "http://hwaseongrace.com",
-   "note": null,
-   "src": "roadrun",
-   "justOpened": false
-  },
-  {
-   "name": "2026 ONE MORE RUN",
-   "cat": "road",
-   "date": "2026-12-12",
-   "loc": "영종구 씨사이드파크 일원 새마펄스",
-   "courses": "하프, 10km, 5km",
-   "status": "접수마감",
-   "reg": "2026.9.14 ~ 2026.11.10",
-   "url": "http://www.omrun.co.kr",
-   "note": null,
-   "src": "roadrun",
-   "justOpened": false
-  },
-  {
-   "name": "2026 성남 헤리티지 런",
-   "cat": "road",
-   "date": "2026-12-12",
-   "loc": "탄천종합운동장 채널A",
-   "courses": "10km, 5km",
-   "status": "접수마감",
-   "reg": "2026.10.21 ~ 2026.12.1",
-   "url": "http://charun.co.kr",
-   "note": null,
-   "src": "roadrun",
    "justOpened": false
   },
   {
