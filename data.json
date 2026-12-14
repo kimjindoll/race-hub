@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-13 17:59",
+ "lastUpdated": "2026-12-14 18:22",
  "sourceLog": {
   "roadrun": "성공 (26건)",
   "triathlon.or.kr": "성공 (29건)"
@@ -27,71 +27,6 @@
    "reg": null,
    "url": "https://www.jindo.go.kr",
    "note": "11월 중 예정, 공식 공지 대기",
-   "justOpened": false
-  },
-  {
-   "name": "제2회 일자산TRAL RUNNING",
-   "cat": "trail",
-   "date": "2026-12-13",
-   "loc": "일자산보훈병원앞 (사)한국산악마라톤연맹",
-   "courses": "8km, 4km",
-   "status": "접수마감",
-   "reg": "2026.10.9 ~ 2026.12.9",
-   "url": "http://koreatrail.net",
-   "note": null,
-   "src": "roadrun",
-   "justOpened": false
-  },
-  {
-   "name": "2026이순신런페스타",
-   "cat": "road",
-   "date": "2026-12-13",
-   "loc": "아산신정호국민관광지야외음악당 (사)이순신백의종군길마라톤",
-   "courses": "6.4km",
-   "status": "접수마감",
-   "reg": "2026.11.3 ~ 2026.12.2",
-   "url": "http://yssmarathon.com",
-   "note": null,
-   "src": "roadrun",
-   "justOpened": false
-  },
-  {
-   "name": "제5회 밤섬 마라톤",
-   "cat": "road",
-   "date": "2026-12-13",
-   "loc": "상암월드컵공원 평화광장 (사)대한생활체육연맹",
-   "courses": "하프, 10km, 5km",
-   "status": "접수마감",
-   "reg": "2026.8.7 ~ 2026.12.6",
-   "url": "http://bamseom.com/",
-   "note": null,
-   "src": "roadrun",
-   "justOpened": false
-  },
-  {
-   "name": "제36회 진주마라톤",
-   "cat": "road",
-   "date": "2026-12-13",
-   "loc": "진주노을공원 진주시육상연맹",
-   "courses": "풀, 하프, 10km, 5km",
-   "status": "접수마감",
-   "reg": "2026.9.14 ~ 2026.9.14",
-   "url": "http://www.jinma.co.kr",
-   "note": null,
-   "src": "roadrun",
-   "justOpened": false
-  },
-  {
-   "name": "2026 시즌마감마라톤대회",
-   "cat": "road",
-   "date": "2026-12-13",
-   "loc": "인천아사이드 경기장 북측 광장 기호일보, 로드스포츠",
-   "courses": "하프, 10km, 5km",
-   "status": "접수마감",
-   "reg": "2026.10.20 ~ 2026.12.4",
-   "url": "http://42195race.com/",
-   "note": null,
-   "src": "roadrun",
    "justOpened": false
   },
   {
