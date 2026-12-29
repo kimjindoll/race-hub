@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-28 09:40",
+ "lastUpdated": "2026-12-29 12:29",
  "sourceLog": {
   "roadrun": "성공 (25건)",
   "triathlon.or.kr": "성공 (29건)"
@@ -27,19 +27,6 @@
    "reg": null,
    "url": "https://www.jindo.go.kr",
    "note": "11월 중 예정, 공식 공지 대기",
-   "justOpened": false
-  },
-  {
-   "name": "대회취소",
-   "cat": "road",
-   "date": "2026-12-28",
-   "loc": "대회취소 대회취소",
-   "courses": "10km, 5km",
-   "status": "접수마감",
-   "reg": "2026.9.20 ~ 2026.10.15",
-   "url": "http://hgru",
-   "note": null,
-   "src": "roadrun",
    "justOpened": false
   },
   {
