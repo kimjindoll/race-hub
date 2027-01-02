@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2027-01-01 10:48",
+ "lastUpdated": "2027-01-02 10:50",
  "sourceLog": {
   "roadrun": "성공 (111건)",
   "triathlon.or.kr": "실패: triathlon.or.kr 파싱 결과가 비정상적으로 적음: 0"
@@ -51,19 +51,6 @@
    "reg": "통상 전년 11~12월 접수",
    "url": "https://blog.naver.com/thread78/224113948638",
    "note": null,
-   "justOpened": false
-  },
-  {
-   "name": "2027 제11회 새해일출런",
-   "cat": "road",
-   "date": "2027-01-01",
-   "loc": "신정교하부육상트랙구장 (사)대한생활체육마라톤협회",
-   "courses": "하프, 10km, 5km",
-   "status": "접수마감",
-   "reg": "2026.10.28 ~ 2026.12.14",
-   "url": "http://www.xn--zl2bt5ndwfh3g20k.kr/",
-   "note": null,
-   "src": "roadrun",
    "justOpened": false
   },
   {
